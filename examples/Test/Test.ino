@@ -19,7 +19,13 @@
 
 #include <dshot-teensy4.hpp>  
 
-static DshotTeensy4 _motors = DshotTeensy4({3});
+// motor => pin
+// 1        5
+// 2        4
+// 3        7
+// 4        6
+
+static DshotTeensy4 _motors = DshotTeensy4({7});
 
 static float MAX = 0.5;
 static float INC = 1e-5;
