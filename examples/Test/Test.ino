@@ -25,7 +25,7 @@
 // 3        7
 // 4        6
 
-static DshotTeensy4 _motors = DshotTeensy4({7});
+static DshotTeensy4 _motors = DshotTeensy4({6});
 
 static float MAX = 0.5;
 static float INC = 1e-5;
